@@ -22,6 +22,50 @@
 						<CommandName>Form.Command.ПрименитьПараметрыВыгрузки</CommandName>
 						<ExtendedTooltip name="НастройкиВыгрузкиПользовательскиеНастройкиПрименитьПараметрыВыгрузкиРасширеннаяПодсказка" id="43"/>
 					</Button>
+					<Popup name="НастройкиВыгрузкиПользовательскиеНастройкиГруппаПодбор" id="84">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Подбор</v8:content>
+							</v8:item>
+						</Title>
+						<ToolTip>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Подбор</v8:content>
+							</v8:item>
+						</ToolTip>
+						<ExtendedTooltip name="НастройкиВыгрузкиПользовательскиеНастройкиГруппаПодборРасширеннаяПодсказка" id="85"/>
+						<ChildItems>
+							<Button name="НастройкиВыгрузкиПользовательскиеНастройкиПодобратьИзСпискаЭлементов" id="80">
+								<Type>CommandBarButton</Type>
+								<CommandName>Form.Command.ПодобратьИзСпискаЭлементов</CommandName>
+								<ExtendedTooltip name="НастройкиВыгрузкиПользовательскиеНастройкиПодобратьИзСпискаЭлементовРасширеннаяПодсказка" id="81"/>
+							</Button>
+							<Button name="НастройкиВыгрузкиПользовательскиеНастройкиВыборкаПоВыгруженнымСсылкам" id="86">
+								<Type>CommandBarButton</Type>
+								<CommandName>Form.Command.ВыборкаПоВыгруженнымСсылкам</CommandName>
+								<ExtendedTooltip name="НастройкиВыгрузкиПользовательскиеНастройкиВыборкаПоВыгруженнымСсылкамРасширеннаяПодсказка" id="87"/>
+							</Button>
+						</ChildItems>
+					</Popup>
+					<Button name="НастройкиВыгрузкиПользовательскиеНастройкиИспользоватьВКачествеЗначенияПоле" id="82">
+						<Type>CommandBarButton</Type>
+						<Representation>PictureAndText</Representation>
+						<CommandName>Form.Item.НастройкиВыгрузкиПользовательскиеНастройки.StandardCommand.UseFieldAsValue</CommandName>
+						<Picture>
+							<xr:Ref>StdPicture.DataCompositionNewGroup</xr:Ref>
+							<xr:LoadTransparent>true</xr:LoadTransparent>
+						</Picture>
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Использовать значение поля</v8:content>
+							</v8:item>
+						</Title>
+						<LocationInCommandBar>InCommandBarAndInAdditionalSubmenu</LocationInCommandBar>
+						<ExtendedTooltip name="НастройкиВыгрузкиПользовательскиеНастройкиИспользоватьВКачествеЗначенияПолеРасширеннаяПодсказка" id="83"/>
+					</Button>
 				</ChildItems>
 			</AutoCommandBar>
 			<ExtendedTooltip name="НастройкиВыгрузкиПользовательскиеНастройкиРасширеннаяПодсказка" id="30"/>
@@ -310,6 +354,49 @@
 			</Type>
 			<MainAttribute>true</MainAttribute>
 		</Attribute>
+		<Attribute name="СвязьСТаблицами" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Связь с таблицами</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTree</v8:Type>
+			</Type>
+			<Columns>
+				<Column name="ТаблицаСвязи" id="1">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Таблица связи</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="ПолеСвязи" id="2">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Поле связи</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
 	</Attributes>
 	<Commands>
 		<Command name="ПрименитьПараметрыВыгрузки" id="1">
@@ -320,6 +407,45 @@
 				</v8:item>
 			</Title>
 			<Action>ПрименитьПараметрыВыгрузки</Action>
+		</Command>
+		<Command name="ПодобратьИзСпискаЭлементов" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Подобрать из списка элементов</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Подобрать из списка элементов</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>StdPicture.ShowInList</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>ПодобратьИзСпискаЭлементов</Action>
+			<Representation>TextPicture</Representation>
+		</Command>
+		<Command name="ВыборкаПоВыгруженнымСсылкам" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>По выгруженным ссылкам</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Выборка по выгруженным ссылкам</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>StdPicture.ShowData</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>ВыборкаПоВыгруженнымСсылкам</Action>
 		</Command>
 	</Commands>
 	<Parameters>
